@@ -17,3 +17,7 @@ scripts/__dropins__/**/*.map
 !AGENTS.md
 
 .scout/
+
+# Local dev config and CORS proxy
+config.json
+cors-proxy.js

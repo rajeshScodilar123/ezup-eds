@@ -1,0 +1,41 @@
+{
+  "meshConfig": {
+    "sources": [
+      {
+        "name": "CommerceGraphQL",
+        "handler": {
+          "graphql": {
+            "endpoint": "https://na1-sandbox.api.commerce.adobe.com/qH63MjxgWCRvRtAVfKaPL/graphql",
+            "operationHeaders": {
+              "Store": "default",
+              "x-api-key": "dacdfb08254d4f0996dbf76da31fb76b",
+              "Magento-Environment-Id": "qH63MjxgWCRvRtAVfKaPL"
+            }
+          }
+        }
+      },
+      {
+        "name": "CatalogService",
+        "handler": {
+          "graphql": {
+            "endpoint": "https://na1-sandbox.api.commerce.adobe.com/qH63MjxgWCRvRtAVfKaPL/cs-graphql",
+            "operationHeaders": {
+              "Magento-Store-Code": "main_website_store",
+              "Magento-Store-View-Code": "default",
+              "Magento-Website-Code": "base",
+              "x-api-key": "dacdfb08254d4f0996dbf76da31fb76b",
+              "Magento-Environment-Id": "qH63MjxgWCRvRtAVfKaPL"
+            }
+          }
+        }
+      }
+    ],
+    "responseConfig": {
+      "headers": {
+        "Access-Control-Allow-Origin": "*",
+        "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
+        "Access-Control-Allow-Headers": "Content-Type, Authorization, x-api-key, Magento-Environment-Id, Magento-Store-Code, Magento-Store-View-Code, Magento-Website-Code, Store"
+      }
+    }
+  }
+}
