@@ -18,6 +18,5 @@ scripts/__dropins__/**/*.map
 
 .scout/
 
-# Local dev config and CORS proxy
-config.json
+# Local dev CORS proxy
 cors-proxy.js
