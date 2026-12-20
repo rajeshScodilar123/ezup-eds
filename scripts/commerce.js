@@ -585,7 +585,10 @@ export async function getConfigFromSession() {
     }
     return parsedConfig;
   } catch (e) {
-    const config = await fetch(configURL);
+    let config = await fetch(configURL);
+    if (!config.ok) {
+      config = await fetch(`${window.location.origin}/demo-config.json`);
+    }
     if (!config.ok) throw new Error('Failed to fetch config');
     const configJSON = await config.json();
     configJSON[':expiry'] = Math.round(Date.now() / 1000) + 7200;
