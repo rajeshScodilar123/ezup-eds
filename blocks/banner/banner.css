@@ -1,0 +1,121 @@
+.banner-container .banner-wrapper {
+  max-width: unset;
+  padding: 0;
+}
+
+.banner {
+  display: flex;
+  flex-direction: column;
+  min-height: 400px;
+  overflow: hidden;
+}
+
+.banner > div {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 900px) {
+  .banner > div {
+    flex-direction: row;
+  }
+}
+
+.banner-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px 24px;
+  background-color: var(--color-brand-700);
+  color: var(--color-neutral-50);
+}
+
+@media (min-width: 900px) {
+  .banner-content {
+    padding: 60px 48px;
+    max-width: 40%;
+  }
+}
+
+.banner-content h2,
+.banner-content h3 {
+  color: var(--color-neutral-50);
+  margin: 0 0 16px;
+  font-size: var(--type-heading-l-size, 28px);
+  line-height: 1.2;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.banner-content p {
+  color: var(--color-neutral-300);
+  margin: 0 0 24px;
+  font-size: var(--type-body-m-size, 16px);
+}
+
+.banner-cta {
+  display: inline-block;
+  padding: 12px 32px;
+  background-color: var(--color-neutral-50);
+  color: var(--color-brand-700);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: var(--type-body-s-size, 14px);
+  border-radius: var(--shape-border-radius-1);
+  text-transform: uppercase;
+  transition: opacity 0.2s;
+  width: fit-content;
+}
+
+.banner-cta:hover {
+  opacity: 0.9;
+}
+
+.banner-media {
+  flex: 1;
+  position: relative;
+  min-height: 250px;
+}
+
+.banner-media picture {
+  display: block;
+  height: 100%;
+}
+
+.banner-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Reversed variant */
+.banner.reversed > div {
+  flex-direction: column;
+}
+
+@media (min-width: 900px) {
+  .banner.reversed > div {
+    flex-direction: row-reverse;
+  }
+}
+
+/* Light variant */
+.banner.light .banner-content {
+  background-color: var(--color-neutral-100);
+  color: var(--color-neutral-900);
+}
+
+.banner.light .banner-content h2,
+.banner.light .banner-content h3 {
+  color: var(--color-neutral-900);
+}
+
+.banner.light .banner-content p {
+  color: var(--color-neutral-700);
+}
+
+.banner.light .banner-cta {
+  background-color: var(--color-brand-700);
+  color: var(--color-neutral-50);
+}
