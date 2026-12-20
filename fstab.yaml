@@ -1,0 +1,5 @@
+mountpoints:
+  /: https://drive.google.com/drive/folders/1-eKfb_Fo342HH1HEag3BzNx5S1eh6DdR
+
+folders:
+  /products/: /products/default
