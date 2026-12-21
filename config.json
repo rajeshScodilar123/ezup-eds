@@ -1,8 +1,8 @@
 {
   "public": {
     "default": {
-      "commerce-core-endpoint": "https://na1-sandbox.api.commerce.adobe.com/qH63MjxgWCRvRtAVfKaPL/graphql",
-      "commerce-endpoint": "https://na1-sandbox.api.commerce.adobe.com/qH63MjxgWCRvRtAVfKaPL/cs-graphql",
+      "commerce-core-endpoint": "https://edge-sandbox-graph.adobe.io/api/546706e5-7609-4e86-a2dd-c9c8dce12243/graphql",
+      "commerce-endpoint": "https://edge-sandbox-graph.adobe.io/api/546706e5-7609-4e86-a2dd-c9c8dce12243/graphql",
       "commerce-assets-enabled": true,
       "commerce-free-gifts-enabled": true,
       "headers": {

@@ -1,0 +1,71 @@
+.announcement-bar-container .announcement-bar-wrapper {
+  max-width: unset;
+  padding: 0;
+}
+
+.announcement-bar {
+  background-color: var(--color-brand-700);
+  color: var(--color-neutral-50);
+  font-size: var(--type-body-xxs-size, 12px);
+  text-align: center;
+  padding: 8px 0;
+}
+
+.announcement-bar-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  max-width: 1264px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.announcement-bar-track {
+  position: relative;
+  min-height: 1.5em;
+  flex: 1;
+  overflow: hidden;
+}
+
+.announcement-bar-slide {
+  display: none;
+  text-align: center;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+.announcement-bar-slide.active {
+  display: block;
+}
+
+.announcement-bar-slide a {
+  color: var(--color-neutral-50);
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+.announcement-bar-slide a:hover {
+  opacity: 0.85;
+}
+
+.announcement-bar-prev,
+.announcement-bar-next {
+  background: none;
+  border: none;
+  color: var(--color-neutral-50);
+  font-size: 20px;
+  cursor: pointer;
+  padding: 0 4px;
+  line-height: 1;
+  opacity: 0.7;
+}
+
+.announcement-bar-prev:hover,
+.announcement-bar-next:hover {
+  opacity: 1;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
