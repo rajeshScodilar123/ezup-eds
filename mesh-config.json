@@ -31,10 +31,9 @@
       }
     ],
     "responseConfig": {
-      "headers": {
-        "Access-Control-Allow-Origin": "*",
-        "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
-        "Access-Control-Allow-Headers": "Content-Type, Authorization, x-api-key, Magento-Environment-Id, Magento-Store-Code, Magento-Store-View-Code, Magento-Website-Code, Store"
+      "CORS": {
+        "origin": "https://*.aem.page",
+        "allowedHeaders": ["Content-Type", "Authorization", "x-api-key", "Magento-Environment-Id", "Magento-Store-Code", "Magento-Store-View-Code", "Magento-Website-Code", "Store"]
       }
     }
   }
