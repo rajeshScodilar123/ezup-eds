@@ -6,6 +6,10 @@ on:
       - 'blocks/**'
     types: [opened, synchronize, reopened]
 
+permissions:
+  contents: read
+  pull-requests: write
+
 jobs:
   check-block-readme:
     runs-on: ubuntu-latest
