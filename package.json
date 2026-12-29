@@ -25,7 +25,7 @@
   },
   "homepage": "https://github.com/hlxsites/aem-boilerplate-commerce#readme",
   "devDependencies": {
-    "@adobe/aem-cli": "16.17.1",
+    "@adobe/aem-cli": "16.22.45",
     "@babel/eslint-parser": "7.29.9",
     "@dropins/build-tools": "1.2.2",
     "eslint": "8.57.1",
